@@ -5,7 +5,6 @@
     "CODEOWNERS": "ignore",
     "tsconfig.*.json": "jsonc"
   },
-
   // Editor Settings
   "editor.fontFamily": "'SF Mono', Menlo, Monaco, 'Courier New', monospace",
   "editor.fontSize": 15,
@@ -13,21 +12,15 @@
   "editor.gotoLocation.multipleDefinitions": "goto",
   "editor.inlineSuggest.enabled": true,
   "editor.minimap.enabled": false,
-  "editor.rulers": [80],
+  "editor.rulers": [
+    80
+  ],
   "editor.semanticHighlighting.enabled": false,
   "editor.stickyScroll.enabled": true,
   "editor.tabSize": 2,
   "editor.tokenColorCustomizations": {
-    "textMateRules": [
-      {
-        "scope": "keyword.other.dotenv",
-        "settings": {
-          "foreground": "#FF000000"
-        }
-      }
-    ]
+    "textMateRules": []
   },
-
   // Workbench Settings
   "workbench.colorTheme": "One Dark Pro",
   "workbench.activityBar.location": "hidden",
@@ -36,7 +29,6 @@
   "workbench.iconTheme": "file-icons",
   "workbench.startupEditor": "newUntitledFile",
   "workbench.view.alwaysShowHeaderActions": false,
-
   "workbench.colorCustomizations": {
     "activityBar.background": "#151a1d",
     "activityBar.border": "#0e1213",
@@ -63,14 +55,11 @@
     "titleBar.border": "#0e1213",
     "widget.shadow": "#00000059"
   },
-
   "oneDarkPro.vivid": true,
-
   // Window Settings
   "window.commandCenter": false,
   "workbench.layoutControl.enabled": false,
   "workbench.layoutControl.type": "menu",
-
   // JSON Schema Settings
   "json.schemaDownload.trustedDomains": {
     "https://schemastore.azurewebsites.net/": true,
@@ -82,14 +71,13 @@
     "https://developer.microsoft.com/json-schemas/": true,
     "https://biomejs.dev": true
   },
-
   // Terminal Settings
   "terminal.integrated.fontSize": 15,
-
   // Markdown Settings
   "markdown.preview.fontSize": 15,
-
   // Other Settings
   "breadcrumbs.enabled": true,
-  "claudeCode.preferredLocation": "panel"
+  "claudeCode.preferredLocation": "panel",
+  "window.newWindowProfile": "Default",
+  "dotenv.enableAutocloaking": false
 }
