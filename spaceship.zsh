@@ -1,5 +1,10 @@
 SPACESHIP_PACKAGE_SHOW=false
 
+# No blank line before each prompt
+SPACESHIP_PROMPT_ADD_NEWLINE=false
+# Single-line prompt: skip the RPROMPT up/down cursor hack (it duplicates the prompt on the top row)
+SPACESHIP_RPROMPT_ADD_NEWLINE=true
+
 # Keep async on (fast response)
 SPACESHIP_PROMPT_ASYNC=true
 
@@ -9,7 +14,6 @@ SPACESHIP_PROMPT_ORDER=(
   node
   exec_time
   git
-  line_sep
   char
 )
 
