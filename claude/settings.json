@@ -64,6 +64,7 @@
       "Bash(docker:*)"
     ]
   },
+  "tui": "fullscreen",
   "hooks": {
     "SessionStart": [
       {
